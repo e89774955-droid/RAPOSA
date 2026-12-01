@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+<Item class="Workspace" referent="RBXWorkspace">
+<Properties>
+<string name="Name">Workspace</string>
+</Properties>
+<Item class="Model" referent="RBX56efe9a0860a45468f8b">
+<Properties>
+<string name="Name">Jacare_IT_WAS_WILD</string>
+<bool name="Archivable">true</bool>
+</Properties>
+<Item class="Part" referent="RBX9d00d34f6deb4543944e">
+<Properties>
+<string name="Name">Corpo</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3</Y><Z>0</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>3.4</X><Y>1.15</Y><Z>1.45</Z></Vector3>
+<Color3 name="Color"><R>0.3254901960784314</R><G>0.4</G><B>0.21568627450980393</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXf0b06b2b20b04979bcae">
+<Properties>
+<string name="Name">Barriga</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.48</Y><Z>0.02</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>2.8</X><Y>0.28</Y><Z>1.15</Z></Vector3>
+<Color3 name="Color"><R>0.5607843137254902</R><G>0.5176470588235295</G><B>0.3568627450980392</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXe91efe7e88c2408a80ae">
+<Properties>
+<string name="Name">Pescoco</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.0</Y><Z>1.12</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1.55</X><Y>0.82</Y><Z>1.0</Z></Vector3>
+<Color3 name="Color"><R>0.3254901960784314</R><G>0.4</G><B>0.21568627450980393</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXea19f32a21ae47b4b4c7">
+<Properties>
+<string name="Name">Cabeca</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.05</Y><Z>1.95</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1.65</X><Y>0.82</Y><Z>1.25</Z></Vector3>
+<Color3 name="Color"><R>0.3254901960784314</R><G>0.4</G><B>0.21568627450980393</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX5821eaf1e41946109335">
+<Properties>
+<string name="Name">Focinho</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.88</Y><Z>2.72</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1.35</X><Y>0.48</Y><Z>1.0</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX60047018289944b6bd73">
+<Properties>
+<string name="Name">Mandibula</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.62</Y><Z>2.55</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1.3</X><Y>0.18</Y><Z>1.0</Z></Vector3>
+<Color3 name="Color"><R>0.5607843137254902</R><G>0.5176470588235295</G><B>0.3568627450980392</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX777472ef15b34e919219">
+<Properties>
+<string name="Name">Olho_Esquerdo</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>-0.58</X><Y>3.48</Y><Z>2.0</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.22</X><Y>0.18</Y><Z>0.22</Z></Vector3>
+<Color3 name="Color"><R>0.803921568627451</R><G>0.6823529411764706</G><B>0.34901960784313724</B></Color3>
+<Enum name="Shape"><int>1</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX17bebb76fed04b9099e9">
+<Properties>
+<string name="Name">Olho_Direito</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0.58</X><Y>3.48</Y><Z>2.0</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.22</X><Y>0.18</Y><Z>0.22</Z></Vector3>
+<Color3 name="Color"><R>0.803921568627451</R><G>0.6823529411764706</G><B>0.34901960784313724</B></Color3>
+<Enum name="Shape"><int>1</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX635ee6f5c94b4699bd22">
+<Properties>
+<string name="Name">Pupila_Esquerda</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>-0.58</X><Y>3.57</Y><Z>2.04</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.08</X><Y>0.08</Y><Z>0.08</Z></Vector3>
+<Color3 name="Color"><R>0.0784313725490196</R><G>0.08627450980392157</G><B>0.07058823529411765</B></Color3>
+<Enum name="Shape"><int>1</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXd8e45893f2d948a49a4e">
+<Properties>
+<string name="Name">Pupila_Direita</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0.58</X><Y>3.57</Y><Z>2.04</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.08</X><Y>0.08</Y><Z>0.08</Z></Vector3>
+<Color3 name="Color"><R>0.0784313725490196</R><G>0.08627450980392157</G><B>0.07058823529411765</B></Color3>
+<Enum name="Shape"><int>1</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX0928ca7f6dc54f8ab961">
+<Properties>
+<string name="Name">Cauda_Base</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.92</Y><Z>-1.75</Z>
+<R00>-1.0</R00><R01>0</R01><R02>1.2246467991473532e-16</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-1.2246467991473532e-16</R20><R21>0</R21><R22>-1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>1.05</X><Y>0.72</Y><Z>1.45</Z></Vector3>
+<Color3 name="Color"><R>0.3254901960784314</R><G>0.4</G><B>0.21568627450980393</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXcf58f884f04540c99fe5">
+<Properties>
+<string name="Name">Cauda_Meio</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.82</Y><Z>-2.9</Z>
+<R00>-1.0</R00><R01>0</R01><R02>1.2246467991473532e-16</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-1.2246467991473532e-16</R20><R21>0</R21><R22>-1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.72</X><Y>0.55</Y><Z>1.25</Z></Vector3>
+<Color3 name="Color"><R>0.3254901960784314</R><G>0.4</G><B>0.21568627450980393</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX36d732047be4421ea306">
+<Properties>
+<string name="Name">Cauda_Ponta</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>2.72</Y><Z>-3.85</Z>
+<R00>-1.0</R00><R01>0</R01><R02>1.2246467991473532e-16</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-1.2246467991473532e-16</R20><R21>0</R21><R22>-1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.42</X><Y>0.38</Y><Z>0.95</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXd3db13361cb1406f8f38">
+<Properties>
+<string name="Name">Pata_Dianteira_E</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>-1.05</X><Y>2.35</Y><Z>0.85</Z>
+<R00>0.9838436927881214</R00><R01>0</R01><R02>0.17902957342582418</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.17902957342582418</R20><R21>0</R21><R22>0.9838436927881214</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.48</X><Y>0.75</Y><Z>0.72</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX5b1d1986059441e78e79">
+<Properties>
+<string name="Name">Pata_Dianteira_D</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>1.05</X><Y>2.35</Y><Z>0.85</Z>
+<R00>0.9838436927881214</R00><R01>0</R01><R02>-0.17902957342582418</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>0.17902957342582418</R20><R21>0</R21><R22>0.9838436927881214</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.48</X><Y>0.75</Y><Z>0.72</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXc1008acf75c54baaadf4">
+<Properties>
+<string name="Name">Pata_Traseira_E</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>-1.05</X><Y>2.35</Y><Z>-1.05</Z>
+<R00>0.9838436927881214</R00><R01>0</R01><R02>0.17902957342582418</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.17902957342582418</R20><R21>0</R21><R22>0.9838436927881214</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.48</X><Y>0.75</Y><Z>0.72</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX92736db2610d4214889a">
+<Properties>
+<string name="Name">Pata_Traseira_D</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>1.05</X><Y>2.35</Y><Z>-1.05</Z>
+<R00>0.9838436927881214</R00><R01>0</R01><R02>-0.17902957342582418</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>0.17902957342582418</R20><R21>0</R21><R22>0.9838436927881214</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.48</X><Y>0.75</Y><Z>0.72</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX3dfbc3c2922f4f6dbbac">
+<Properties>
+<string name="Name">Escama_Dorsal_1</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>-1.25</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXc950a5c48b1d4ea392be">
+<Properties>
+<string name="Name">Escama_Dorsal_2</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>-0.75</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXc4555ae39c88482fad12">
+<Properties>
+<string name="Name">Escama_Dorsal_3</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>-0.25</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBX453fc5c7d99c41498cad">
+<Properties>
+<string name="Name">Escama_Dorsal_4</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>0.25</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXe7c155290ea6443480fb">
+<Properties>
+<string name="Name">Escama_Dorsal_5</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>0.75</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item><Item class="Part" referent="RBXf2e593e5138846e7ac2d">
+<Properties>
+<string name="Name">Escama_Dorsal_6</string>
+<bool name="Anchored">true</bool>
+<bool name="CanCollide">true</bool>
+<bool name="CanQuery">true</bool>
+<bool name="CanTouch">true</bool>
+<CoordinateFrame name="CFrame"><X>0</X><Y>3.64</Y><Z>1.15</Z>
+<R00>1.0</R00><R01>0</R01><R02>0.0</R02>
+<R10>0</R10><R11>1</R11><R12>0</R12>
+<R20>-0.0</R20><R21>0</R21><R22>1.0</R22></CoordinateFrame>
+<Vector3 name="Size"><X>0.36</X><Y>0.18</Y><Z>0.34</Z></Vector3>
+<Color3 name="Color"><R>0.19215686274509805</R><G>0.24313725490196078</G><B>0.15294117647058825</B></Color3>
+<Enum name="Shape"><int>0</int></Enum>
+<token name="Material">256</token>
+<float name="Transparency">0</float>
+</Properties></Item>
+</Item>
+</Item>
+</roblox>
